@@ -1,0 +1,68 @@
+name: mesh_messenger
+description: WhatsApp-style messenger with offline mesh networking
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  # State management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  # Navigation
+  go_router: ^13.0.0
+  # Networking
+  dio: ^5.4.0
+  socket_io_client: ^2.0.3
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  sqflite: ^2.3.0
+  path_provider: ^2.1.2
+  # Encryption
+  libsodium: ^3.0.0
+  pointycastle: ^3.7.3
+  # Mesh / BLE
+  flutter_blue_plus: ^1.32.0
+  wifi_iot: ^0.3.19
+  network_info_plus: ^5.0.3
+  permission_handler: ^11.1.0
+  nearby_connections: ^4.1.1
+  # Media
+  image_picker: ^1.0.7
+  file_picker: ^6.1.1
+  record: ^5.0.4
+  audioplayers: ^6.0.0
+  video_player: ^2.8.1
+  cached_network_image: ^3.3.1
+  # QR code
+  qr_code_scanner: ^1.0.1
+  qr_flutter: ^4.1.0
+  # Utils
+  uuid: ^4.2.2
+  intl: ^0.19.0
+  logger: ^2.0.2
+  equatable: ^2.0.5
+  freezed_annotation: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  freezed: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf

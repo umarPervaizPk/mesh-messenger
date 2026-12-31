@@ -1,0 +1,42 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.keystore
+android/key.properties
+android/captures/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/build/
+ios/Runner.xcworkspace/xcuserdata/
+
+# Node
+backend/node_modules/
+backend/.env
+backend/logs/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.jks
+*.keystore
+
+# Misc
+*.log
+.env
